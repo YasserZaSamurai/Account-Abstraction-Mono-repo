@@ -1,0 +1,24 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+remappings = [
+    '@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/',
+    'foundry-era-contracts/=lib/foundry-era-contracts/src/system-contracts/contracts/',
+    'forge-std/=lib/forge-std/src/',
+    'era-contracts/=lib/era-contracts/contracts/',
+    '@matterlabs/zksync-contracts/=lib/era-contracts/lib/zksync-contracts/',
+]
+
+# This is the section the compiler looks at when you use --zksync
+[profile.default.zksync]
+# zksolc = "1.5.6"  # Fixed the SolcReq error by defining the version string directly
+# is_system = true
+
+# [profile.default.zksync.settings.optimizer]
+# mode = "3"
+
+# [profile.default.zksync.settings]
+# This helps with the "Stack Too Deep" by falling back to size optimization
+# is_fallback_to_optimizing_for_size_enabled = true

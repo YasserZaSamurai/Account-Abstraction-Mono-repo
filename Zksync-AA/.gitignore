@@ -1,0 +1,13 @@
+# Private Keys & Environment
+.env
+.env.*
+
+# Foundry Output & Caches
+out/
+cache/
+cache_zk/
+broadcast/
+broadcast-zksync/
+
+# Node/JS (if you have frontend or hardhat leftovers)
+node_modules/
